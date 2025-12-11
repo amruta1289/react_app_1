@@ -1,0 +1,261 @@
+#root {
+ width: 100%;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.error {
+  color: red;
+}
+
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 0 15px;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+  height: 69px;
+  border-radius: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  padding: 0;
+  margin-right: 10px;
+  height: 38px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font: normal normal bold 1rem / 1.438rem Arial, sans-serif;
+  letter-spacing: 0;
+  color: rgb(0 0 0 / 87%);
+  opacity: 1;
+}
+
+.dropdown-container {
+  display: flex;
+  align-items: center;
+  border-right: 1px solid #cccc;
+  padding-right: 24px;
+}
+
+.dropdown-container label {
+  margin-right: 10px;
+  text-align: center;
+  font: normal normal bold 0.8rem / 1.438rem Arial, sans-serif;
+  letter-spacing: 0;
+  color: rgb(0 0 0 / 87%);
+  opacity: 1;
+}
+
+.market-dropdown {
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 7px;
+  gap: 20px;
+  padding-bottom: 25px;
+}
+
+.padding20 {
+  margin: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+  width: 22%;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  height: calc(84vh - 193px);
+}
+
+.logout {
+  cursor: pointer;
+  line-height: 0 !important;
+}
+
+.card-icon img {
+  margin-bottom: 15px;
+  margin-top: 34%;
+  width: 32%;
+}
+
+.card h3 {
+  font: normal normal bold 1rem / 1.438rem Arial, sans-serif;
+  letter-spacing: 0;
+  color: #000;
+  opacity: 1;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.card.highlight {
+  border: 2px solid #e43c3c; /* Red border for highlighted card */
+}
+
+.card.highlight h3 {
+  color: #e43c3c; /* Red text for highlighted card */
+}
+
+.card.highlight p {
+  font-weight: bold;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+.circle {
+  width: 140px; /* Width of the circle */
+  height: 140px; /* Height of the circle (equal to width) */
+  background: #ffefef 0% 0% no-repeat padding-box;
+  opacity: 1;
+  border-radius: 50%; /* This makes it a perfect circle */
+  margin: 0 auto;
+}
+
+.border {
+  border-top: 1px solid rgb(204 204 204 / 80%);
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.card:hover {
+  background: #d63b3a;
+}
+
+.bacg {
+  padding-top: 12px;
+  border-radius: 6px 6px 0 0;
+  margin: 2px;
+  background: #ffff;
+}
+
+.card:hover .bacg {
+  background: #ffff;
+}
+
+.card:hover h3 {
+  color: #ffff;
+}
+
+.pad {
+  padding: 19px 29px 21px 20px;
+  height: 102px;
+}
+
+.wrap {
+  background: #eaeff5;
+  height: 100%;
+}
+
+.rightwrap {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.clog {
+  margin-top: 23px;
+}
+
+.info {
+  line-height: 13px;
+}
+
+.info img {
+  border-right: 1px solid #cccc;
+  padding-right: 15px;
+}
+
+:host ::ng-deep .top .mat-mdc-form-field {
+  margin-top: 12px;
+}
+
+.header-wrap {
+  background: #507496;
+  /* max-height: 273px; */
+  height: 100%;
+  padding-top: 20px;
+}
+
+.hometitle {
+  width: 932px;
+  text-align: center;
+  margin: 0 auto;
+  color: #ffff;
+  padding: 34px 22px;
+}
